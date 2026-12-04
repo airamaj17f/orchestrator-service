@@ -1,0 +1,65 @@
+{
+	"info": {
+		"_postman_id": "c594036e-4ec5-4afc-930e-8f6938cdb93f",
+		"name": "orchestrator-service",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "60335408",
+		"_collection_link": "https://airamaj17f-4571586.postman.co/workspace/Airam-Ant%C3%B3n-Ju%C3%A1rez's-Workspace~353a22c0-6946-4901-8ed7-2ac53f1810b3/collection/60335408-c594036e-4ec5-4afc-930e-8f6938cdb93f?action=share&source=collection_link&creator=60335408"
+	},
+	"item": [
+		{
+			"name": "health",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{url}}/health",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"health"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Crear ejecución",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/executions",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"executions"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "url",
+			"value": "http://localhost:8080"
+		}
+	]
+}
